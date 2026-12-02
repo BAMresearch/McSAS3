@@ -1,0 +1,1 @@
+readme.rst:362: [broken] https://doi.org/10.1107/S1600576726009568: 403 Client Error: Forbidden for url: https://journals.iucr.org/paper?S1600576726009568
