@@ -355,6 +355,13 @@ at the moment, the only bin weighting scheme implemented is the volume-weighted 
 
 For each histogramming range, histogram-independent population statistics are also calculated and provided, both in the PDF as well as in the McSAS output state file. These can be read automatically from there later on.
 
+## Citing This Work
+
+If you use McSAS3 in your research, please cite:
+
+Pauw, B. R. & Bressler, I. (2026). *J. Appl. Cryst.* **59**.
+[https://doi.org/10.1107/S1600576726009568](https://doi.org/10.1107/S1600576726009568)
+
 ## Documentation
 
 https://BAMresearch.github.io/McSAS3
