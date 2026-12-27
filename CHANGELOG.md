@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## v1.4.2 (2026-12-27)
+
+### Bug fixes
+
+* fix: keep the lowest-Q point when rebinning 1D data ([`b233579`](https://github.com/BAMresearch/McSAS3/commit/b2335790ab04314549409bb86d5fae5e236bf55f))
+
+### Documentation
+
+* docs: add published literature citation ([`ac86c7c`](https://github.com/BAMresearch/McSAS3/commit/ac86c7c20f180a3a48802450b03887fa3803161b))
+
 ## v1.4.1 (2026-09-11)
 
 ### Bug fixes
