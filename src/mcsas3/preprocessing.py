@@ -226,6 +226,7 @@ def rebin_1d_bundle(
         rebinnable["_bin"] = 0
     else:
         bin_edges = np.logspace(np.log10(q_min), np.log10(q_max), num=nbins + 1)
+        bin_edges[0] = q_min  # rounding can put this edge just above q_min, which would drop the first point
         bin_edges[-1] = bin_edges[-1] + 1e-3 * (bin_edges[-1] - bin_edges[-2])
         bin_numbers = np.searchsorted(bin_edges, clipped_data["Q"].to_numpy(dtype=float), side="right") - 1
         valid = (bin_numbers >= 0) & (bin_numbers < nbins)

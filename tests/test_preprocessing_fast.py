@@ -85,6 +85,17 @@ def test_rebin_1d_bundle_uses_absolute_intensity_for_uncertainty_floor():
     np.testing.assert_allclose(prepared.frame.loc[0, "ISigma"], 0.5)
 
 
+@pytest.mark.parametrize("q_min", [0.03141, 0.0123, 0.0457, 0.0789, 0.1003])
+def test_rebin_1d_bundle_keeps_the_first_and_last_points(q_min):
+    # Rounding in the log-spaced edges can place the first edge just above the lowest Q value.
+    frame = pandas.DataFrame(data={"Q": [q_min, 0.2, 0.78528], "I": [50.0, 10.0, 2.0], "ISigma": [0.5, 0.1, 0.02]})
+
+    prepared = rebin_1d_bundle(bundle_from_1d_dataframe(frame), nbins=100, iemin=0.01, source_frame=frame)
+
+    np.testing.assert_allclose(prepared.frame["Q"], frame["Q"])
+    np.testing.assert_allclose(prepared.frame["I"], frame["I"])
+
+
 def test_prepare_1d_bundle_rejects_malformed_data_range():
     frame = pandas.DataFrame(
         data={
