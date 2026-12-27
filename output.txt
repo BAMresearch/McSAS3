@@ -1,1 +1,11 @@
+readme.rst:409: [broken] design_documentation/canonical_data_contract.md: 
+readme.rst:409: [broken] design_documentation/generated_module_dependencies.md: 
+readme.rst:409: [broken] design_documentation/upgrade_plan.md: 
 readme.rst:362: [broken] https://doi.org/10.1107/S1600576726009568: 403 Client Error: Forbidden for url: https://journals.iucr.org/paper?S1600576726009568
+readme.rst:3: [timeout] https://img.shields.io/endpoint?url=https://BAMresearch.github.io/McSAS3/coverage-report/cov.json: HTTPSConnectionPool(host='img.shields.io', port=443): Read timed out. (read timeout=30)
+readme.rst:3: [timeout] https://img.shields.io/github/commits-since/BAMresearch/McSAS3/v1.4.2.svg: HTTPSConnectionPool(host='img.shields.io', port=443): Read timed out. (read timeout=30)
+readme.rst:3: [timeout] https://img.shields.io/pypi/dw/mcsas3.svg: HTTPSConnectionPool(host='img.shields.io', port=443): Read timed out. (read timeout=30)
+readme.rst:3: [timeout] https://img.shields.io/pypi/l/mcsas3.svg: HTTPSConnectionPool(host='img.shields.io', port=443): Read timed out. (read timeout=30)
+readme.rst:3: [timeout] https://img.shields.io/pypi/pyversions/mcsas3.svg: HTTPSConnectionPool(host='img.shields.io', port=443): Read timed out. (read timeout=30)
+readme.rst:3: [timeout] https://img.shields.io/pypi/v/mcsas3.svg: HTTPSConnectionPool(host='img.shields.io', port=443): Read timed out. (read timeout=30)
+readme.rst:3: [timeout] https://img.shields.io/pypi/wheel/mcsas3.svg: HTTPSConnectionPool(host='img.shields.io', port=443): Read timed out. (read timeout=30)
